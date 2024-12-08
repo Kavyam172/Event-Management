@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "main": "app.js",
   "scripts": {
-    "start": "node main",
-    "dev": "nodemon main",
+    "start": "node init && node main",
+    "dev": "node init && nodemon main",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "Kavyam Sachdeva",
